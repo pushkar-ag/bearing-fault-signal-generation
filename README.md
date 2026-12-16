@@ -5,7 +5,7 @@ vibration signals of bearing faults from a physics model. Its physical settings 
 resonance, slip) are tuned from only five real 85-ms windows per fault type. Every generated window can be traced back to
 named physical quantities.
 
-Pushkar Agrawal and Prof. Madhurjya Dev Chaudhary, Department of Mechanical Engineering, BITS Pilani, Pilani Campus
+Pushkar Agrawal, Sukrit Agrawal and Prof. Madhurjya Dev Chaudhary, Department of Mechanical Engineering, BITS Pilani, Pilani Campus
 
 ## What is here
 
