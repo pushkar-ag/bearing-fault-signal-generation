@@ -15,12 +15,12 @@ Pushkar Agrawal, Sukrit Agrawal and Prof. Madhurjya Dev Chaudhary, Department of
 | `piae_dt/` | **PIAE-DT**, the physics-informed auto-encoder of Shang et al. (2026), written from the paper, for comparison |
 | `data/raw/cwru/` | the ten CWRU recordings used here |
 | `common/` | data loading, time split, closeness measures, fault classifier |
-| `docs/` | three short guides (PDF): the physics model, the signal generation, the closeness measures |
+| `docs/` | the final report (PDF): physics model, critic, training, closeness measures, results |
 | `results/` | tuned settings and scores of five runs (seeds 0-4), generated signals of seed 0 |
 | `archive/physics_model/` | the physics model on its own: equations, fit to full recordings, checks, an earlier MATLAB version |
 | `tests/` | quick checks |
 
-Start with `docs/2_signal_generation.pdf`, then read `signal_generation/physics.py` and `model.py`.
+Start with `docs/SOP Final Report.pdf`, then read `signal_generation/physics.py` and `model.py`.
 
 ## Setup
 
@@ -74,7 +74,7 @@ better unless noted.
 - The results hold for one bearing type on one test rig at 0 hp. The final form of the model was chosen by comparing variants on the
   test windows, so the scores are not fully independent of that choice.
 
-More in `docs/2_signal_generation.pdf`, including all limitations.
+More on the calibrated model in `docs/SOP Final Report.pdf`; Section 11 lists the limitations.
 
 **Repeating the numbers.** A run is fixed by its seed. Scoring the stored signals gives exactly the stored scores.
 Signals made again from the saved settings agree to the last digit of a 32-bit number. That is enough to move a single

@@ -3,7 +3,7 @@ How close is a set of generated windows G to a set of real windows R?
 
 A generated and a real window are never lined up in time (random first strike, slip, noise), so sample-by-
 sample errors say nothing: white noise scores as well as a second real recording. The measures here compare
-summaries that do not depend on timing. docs/3_closeness_metrics.pdf gives the reasons and the validity check.
+summaries that do not depend on timing. Section 9 of docs/SOP Final Report.pdf gives the reasons.
 
     raw_rmse             sample-by-sample RMSE; kept only to show that it fails
     feature_error_pct    error of the mean RMS, kurtosis and crest factor [%]
