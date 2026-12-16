@@ -1,6 +1,3 @@
-# CWRU recordings: download them, see README.md
-data/raw/
-
 # Generated signals are large. Seed 0 of each method is kept in the repository; the others can be made again.
 results/signals/*
 !results/signals/*_seed0.npz

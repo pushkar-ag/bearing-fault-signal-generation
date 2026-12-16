@@ -21,7 +21,7 @@ from scipy.io import loadmat
 from scipy.signal import resample_poly
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# README.md lists the files. Set CWRU_DIR if they are kept somewhere else.
+# The recordings are part of the repository. Set CWRU_DIR to read them from another folder.
 RAW_DIR = os.environ.get("CWRU_DIR", os.path.join(ROOT, "data", "raw", "cwru"))
 
 RATE_HZ = 12000.0           # sampling rate of every signal used here [Hz]
@@ -78,7 +78,7 @@ def load_record(relative_file, expected_sha256):
     """Read one .mat file: (drive-end signal, shaft speed [rpm], name of the drive-end variable)."""
     path = os.path.join(RAW_DIR, relative_file)
     if not os.path.exists(path):
-        raise FileNotFoundError(f"{path} is missing. README.md lists the files and download links.")
+        raise FileNotFoundError(f"{path} is missing. README.md lists the files and their sources.")
     actual = file_sha256(path)
     if actual != expected_sha256:
         raise ValueError(f"{relative_file}: checksum {actual} does not match {expected_sha256}")

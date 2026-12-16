@@ -13,6 +13,7 @@ Pushkar Agrawal, Sukrit Agrawal and Prof. Madhurjya Dev Chaudhary, Department of
 |---|---|
 | `signal_generation/` | **The calibrated model**: a physics model makes the signals; a small neural network, the critic, only tunes its settings |
 | `piae_dt/` | **PIAE-DT**, the physics-informed auto-encoder of Shang et al. (2026), written from the paper, for comparison |
+| `data/raw/cwru/` | the ten CWRU recordings used here |
 | `common/` | data loading, time split, closeness measures, fault classifier |
 | `docs/` | three short guides (PDF): the physics model, the signal generation, the closeness measures |
 | `results/` | tuned settings and scores of five runs (seeds 0-4), generated signals of seed 0 |
@@ -24,9 +25,7 @@ Start with `docs/2_signal_generation.pdf`, then read `signal_generation/physics.
 ## Setup
 
 1. Install Python 3.14 and the packages: `pip install -r requirements.txt`
-2. Download the ten CWRU recordings listed at the end of this page into `data/raw/cwru/`. If they are kept elsewhere, set
-   the environment variable `CWRU_DIR` to that folder. The code checks every file against a checksum.
-3. Run the checks from the repository folder: `python -m tests.run_checks`
+2. Run the checks from the repository folder: `python -m tests.run_checks`
 
 ## Use
 
@@ -84,9 +83,9 @@ classifier training by about one point.
 ## Data
 
 Drive-end recordings of the Case Western Reserve University Bearing Data Center, <https://engineering.case.edu/bearingdatacenter>.
-They are not included here.
+The ten files used here are in `data/raw/cwru/`, unchanged from the source.
 
-| Class | Save as | Link |
+| Class | File | Source |
 |---|---|---|
 | normal | `data/raw/cwru/normal/97.mat` | <https://engineering.case.edu/sites/default/files/97.mat> |
 | IR007 | `data/raw/cwru/12k_de/105.mat` | <https://engineering.case.edu/sites/default/files/105.mat> |
